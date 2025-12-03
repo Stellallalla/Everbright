@@ -1,0 +1,20 @@
+{
+    "name": "everbright",
+    "version": "1.0.0",
+    "description": "A clean, simple platform that helps people instantly find and join volunteer opportunities that truly matter.",
+    "main": "index.html",
+    "scripts": {
+        "start": "live-server"
+    },
+    "keywords": [
+        "volunteer",
+        "opportunities",
+        "community",
+        "volunteering"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "live-server": "^1.2.2"
+    }
+}

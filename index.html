@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Everbright - Find and join volunteer opportunities that matter">
+    <title>Everbright - Volunteer Opportunities</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>Everbright</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#opportunities">Opportunities</a></li>
+                    <li><a href="#next-event">Next Event</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Find Your Purpose</h2>
+                <p>A clean, simple platform that helps you instantly find and join volunteer opportunities that truly matter.</p>
+                <button class="cta-button">Get Started</button>
+            </div>
+        </section>
+
+        <!-- Opportunities Section -->
+        <section id="opportunities" class="opportunities">
+            <div class="container">
+                <h2>Volunteer Opportunities</h2>
+                <div class="opportunities-grid" id="opportunities-list">
+                    <!-- Opportunities will be loaded here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Next Volunteer Event Section -->
+        <section id="next-event" class="next-event">
+            <div class="container">
+                <h2>Next Volunteer Event</h2>
+                <div class="event-content">
+                    <div class="event-info">
+                        <h3>Marina Bay Sands Event Plaza Meetup</h3>
+                        <p><strong>Location:</strong> Marina Bay Sands Event Plaza, Singapore</p>
+                        <p><strong>Coordinates:</strong> 1.2834°N, 103.8607°E</p>
+                        <p>Join us for our upcoming volunteer meetup! Connect with fellow volunteers, learn about new opportunities, and make a difference together in our community.</p>
+                        <button class="cta-button" onclick="scrollToContact()">Sign Up Now</button>
+                    </div>
+                    <div class="event-map">
+                        <iframe width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.8173926097934!2d103.85795302346822!3d1.2834099987090324!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da1a45123456a1%3A0x1234567890abcdef!2sMarina%20Bay%20Sands%20Event%20Plaza!5e0!3m2!1sen!2ssg!4v1701619200000" title="Next Volunteer Event Location - Marina Bay Sands Event Plaza"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2>Why Everbright?</h2>
+                <div class="about-content">
+                    <p>Everbright removes the confusion and scattered information often found in volunteer spaces. By giving you an organized hub to explore projects, connect with groups, and coordinate actions easily, we encourage you to contribute meaningfully to your community.</p>
+                    <p>Our streamlined tools make participation accessible, social, and impactful.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Get in Touch</h2>
+                <form class="contact-form" id="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-button">Send</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Everbright. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
